@@ -1,0 +1,7 @@
+# 自定义表情包文案模板（可选）
+# 格式：触发条件|文案，每行一条，# 开头为注释
+# 触发条件：rise_<情绪> 表示该情绪概率飙升（突变帧），peak_<情绪> 表示该情绪峰值帧
+# 情绪可用：angry disgust fear happy neutral sad surprise
+# 示例：
+# rise_fear|我当时害怕极了
+# peak_happy|快乐就完事了
